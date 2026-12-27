@@ -16,7 +16,7 @@ Student developer from India. I'm into coding, startups and anything AI. Here's 
 
 ## RepVerse
 
-<a href="https://repverse.pages.dev"><img src="assets/repverse.jpg" alt="RepVerse: battle your friends live. A ninja under a red gate at night" width="100%"></a>
+<a href="https://repverse.pages.dev"><img src="assets/repverse.jpg" alt="RepVerse: every push-up is a strike. A ninja doing a push-up in front of red rays" width="100%"></a>
 
 **Work out against your friends, live.** Everyone joins from their own phone, and the camera counts your reps while you compete.
 
