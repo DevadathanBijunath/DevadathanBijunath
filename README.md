@@ -40,6 +40,16 @@ Student developer from India. I'm into coding, startups and anything AI. Here's 
 
 **Still in progress.** Experts need to check the data before any farmer uses it.
 
+## Open source
+
+**[Training AI on old laptops and phones](https://github.com/DevadathanBijunath/weak-devices-llm-training)**
+
+AI usually gets trained in huge data centres. I wanted to know if slow devices with no GPU could help too, so I built a small training network and tested it, even on an Android phone. It turns out slow devices can make the training worse, unless you combine their work the right way.
+
+**[Sarathi](https://github.com/DevadathanBijunath/sarathi)**
+
+A tiny helper that lives on your Mac's screen. Type "remind me tomorrow at 7am to pack my bag" and it does it. It's free and the AI runs on your Mac.
+
 ## Stuff I build with
 
 <img src="https://skillicons.dev/icons?i=kotlin,ts,react,python,fastapi,postgres,supabase" alt="Kotlin, TypeScript, React, Python, FastAPI, PostgreSQL, Supabase" width="60%">
