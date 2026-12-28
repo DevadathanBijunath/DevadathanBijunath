@@ -2,6 +2,8 @@
 
 Student developer from India. I'm into coding, startups and anything AI. Here's what I'm working on:
 
+**[My website](https://devadathanbijunath.github.io)** | **[LinkedIn](https://www.linkedin.com/in/devadathanbijunath)**
+
 ## Ofika
 
 <img src="assets/ofika.jpg" alt="Ofika with a spreadsheet, a document and a presentation open on three phones" width="100%">
