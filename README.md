@@ -25,7 +25,7 @@ Student developer from India. I'm into coding, startups and anything AI. Here's 
 - Race, go 2v2, or see who can hold a plank the longest
 - No friends online? Try a quick match, or fight bosses solo
 
-**[Play it here](https://repverse.pages.dev).** Coming to Google Play too.
+**[See RepVerse](https://repverse.pages.dev).** Coming to Google Play.
 
 ## Nutrivana
 
